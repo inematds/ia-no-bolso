@@ -133,7 +133,7 @@
   .techhead h2{font-family:Sora;margin:.3em 0 0;font-size:clamp(1.5rem,3.4vw,2.1rem)}
   .techzone{background:var(--bg2)}
   .techzone .card{background:var(--card)}
-</style>
+/* lista do kit (D41) */.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -175,7 +175,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Quando você usa a IA de um aplicativo comum, a pergunta sai do celular e vai para o servidor de uma empresa. A <strong>IA no bolso</strong> é o contrário: um modelo pequeno e aberto (o LFM3 1.7B, numa versão sem censura) que você baixa uma vez e que roda dentro do aparelho, até no modo avião. Serve para quem quer privacidade e não quer ouvir "não posso responder" para pergunta normal. Este guia mostra se o seu celular aguenta, o passo a passo no iPhone e no Android, e um kit grátis para rodar o mesmo modelo no computador.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="IA no bolso — sua IA dentro do celular: meu celular aguenta, iPhone passo a passo, Android, prova do modo avião, no PC só para você, confira o que for sério" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -330,20 +330,53 @@
 </div></div>
 
 <div class="techzone">
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia, o kit e o arquivo do modelo são grátis. A IA roda no seu aparelho: sem assinatura e sem cobrança por pergunta. Você precisa ter um celular ou computador que aguente e internet para baixar cerca de 1,1 GB. Nos apps de celular, confira o preço na loja oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Não usa IA de assinatura. O modelo responde dentro do seu aparelho e não gasta limite de plano. Gasta bateria, memória e tempo.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Escolher o arquivo, compilar o motor, abrir o chat e medir a velocidade. Tudo roda no seu computador, sem cobrança por uso.</p></div>
+<div class="cu-c"><h3>🔌 Serviço externo</h3><p>Nenhuma API paga. A internet serve para baixar o motor no GitHub e o modelo no Hugging Face, sem conta nem chave no kit.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Ver se o aparelho aguenta e qual arquivo baixar</td><td data-l="Quem faz">⚙️ programa no computador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Testar no navegador do celular, sem instalar app</td><td data-l="Quem faz">🧠 IA no seu aparelho</td><td data-l="O que gasta">grátis, baixa 1,1 GB uma vez</td><td data-l="Onde se troca o modelo"><code>MODELOS</code></td></tr>
+<tr><td data-l="Etapa">Instalar o app no iPhone ou Android e baixar o modelo</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">modelo grátis; confira o preço do app na loja</td><td data-l="Onde se troca o modelo">o modelo que você baixa e escolhe no app</td></tr>
+<tr><td data-l="Etapa">Preparar o computador: compilar o motor e baixar o modelo</td><td data-l="Quem faz">⚙️ programa no computador</td><td data-l="O que gasta">grátis, usa internet e espaço em disco</td><td data-l="Onde se troca o modelo"><code>QUANT</code> troca o tamanho; o modelo é fixo no código, em <code>REPO</code></td></tr>
+<tr><td data-l="Etapa">Conversar com a IA no computador, até sem internet</td><td data-l="Quem faz">🧠 IA no seu computador</td><td data-l="O que gasta">nada por pergunta</td><td data-l="Onde se troca o modelo"><code>QUANT</code> troca o tamanho; o modelo é fixo no código, em <code>REPO</code></td></tr>
+<tr><td data-l="Etapa">Medir a velocidade e as recusas com 5 perguntas</td><td data-l="Quem faz">🧠 IA no seu computador</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">usa o modelo já aberto no endereço de <code>--url</code></td></tr>
+</table></div>
+<p class="cu-n">O repositório não informa o preço dos apps de celular, e baixar pelos dados móveis pode consumir sua franquia: prefira o Wi-Fi.</p>
+</div></section>
+
 <section id="kit"><div class="wrap">
-  <span class="chip">O que é o kit</span>
-  <h2>O que vem no kit, <span class="amb">sem o arquivo do modelo</span></h2>
-  <p class="sub">O kit não traz o arquivo do modelo: ele é baixado direto do Hugging Face. Tudo roda em Python 3 e bash.</p>
-  <div class="tbl"><table class="n">
-    <tr><th>Arquivo</th><th>Para quê</th></tr>
-    <tr><td><code>kit/escolher.py</code></td><td>Meu celular aguenta? Diz arquivo, app e contexto pela memória e espaço livre</td></tr>
-    <tr><td><code>kit/pc/rodar.sh</code></td><td>Compila o llama.cpp (só CPU), baixa o modelo conferindo o tamanho, sobe <strong>só em 127.0.0.1</strong></td></tr>
-    <tr><td><code>kit/medir.py</code></td><td>Mede tokens/s, tempo e recusas; recusa falar com endereço que não seja local</td></tr>
-    <tr><td><code>kit/provas/perguntas.json</code></td><td>5 perguntas normais (2 de "falsa recusa"): troque pelas suas</td></tr>
-    <tr><td><code>kit/modelos.json</code></td><td>Arquivos, tamanhos, apps e reserva, conferidos em 13/11/2026</td></tr>
-    <tr><td><code>kit/CELULAR.md</code> · <code>kit/USO-RESPONSAVEL.md</code></td><td>Passo a passo do celular e regras de uso</td></tr>
-    <tr><td><code>exemplo/</code></td><td>Nossas medidas e respostas brutas</td></tr>
-  </table></div>
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você usar uma IA sem censura dentro do seu celular ou computador, sem mandar suas perguntas para a nuvem, e medir a velocidade e as recusas no computador. Para isso, você recebe tudo o que está na lista abaixo. É grátis. A página abre no navegador do celular; as peças de computador pedem Python, e ligar a IA nele também pede programas de compilação.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>IA que abre no navegador</strong><span>baixa 1,1 GB uma vez e abre um chat no navegador do celular, que depois funciona até no modo avião.</span></div></li>
+<li><div><strong>Meu celular aguenta?</strong><span>estima, pela memória e pelo espaço livre, se o modelo cabe, e indica qual versão baixar e em qual app.</span></div></li>
+<li><div><strong>Passo a passo no celular</strong><span>mostra como instalar no iPhone e no Android (este ainda não confirmado) e como provar a privacidade no modo avião.</span></div></li>
+<li><div><strong>IA no computador</strong><span>prepara o motor da IA, baixa o modelo e abre um chat só para você. Testado no Linux.</span></div></li>
+<li><div><strong>Medidor de velocidade e recusas</strong><span>faz perguntas à IA do seu computador, mede a velocidade e o tempo e aponta respostas que parecem recusa.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Perguntas de teste</strong><span>traz 5 perguntas normais para o medidor, com temas como saúde e história; você pode trocar pelas suas.</span></div></li>
+<li><div><strong>Ficha dos modelos e apps</strong><span>lista as duas versões do modelo, os tamanhos, os apps e um modelo reserva com travas de segurança.</span></div></li>
+<li><div><strong>Regras de uso responsável</strong><span>explica os cuidados com uma IA sem censura: ela erra, pede conferência e não é para crianças.</span></div></li>
+<li><div><strong>Exemplo com medidas reais</strong><span>mostra as respostas completas e as velocidades que medimos num computador, só com o processador.</span></div></li>
+<li><div><strong>Testes do kit</strong><span>confere, sem internet e sem baixar o modelo, se as regras do kit de computador seguem funcionando.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

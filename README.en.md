@@ -33,6 +33,34 @@ Full guide (landing + step by step): **https://inematds.github.io/ia-no-bolso/gu
 
 The kit does **not** include the model file: it is downloaded directly from Hugging Face. Read Liquid AI’s license before using it.
 
+## How much it costs
+
+The guide, the kit, and the model file are free. The AI runs on your device: no subscription and no charge per question. You need a phone or computer that can handle it and internet to download about 1.1 GB. For the phone apps, check the price in the official store.
+
+- **🧠 AI:** It doesn't use subscription AI. The model answers inside your device and doesn't use up any plan limit. It uses battery, memory, and time.
+- **⚙️ Software, no AI:** Choose the file, compile the engine, open the chat, and measure the speed. Everything runs on your computer, with no usage charges.
+- **🔌 External service:** No paid API. The internet is used to download the engine from GitHub and the model from Hugging Face, with no account or key needed in the kit.
+
+## What’s in the kit
+
+This kit helps you use an uncensored AI on your phone or computer, without sending your questions to the cloud, and measure speed and refusals on your computer. Here’s what you get:
+
+**The main parts**
+
+- **[AI that opens in your browser](celular/index.html)**: downloads 1.1 GB once and opens a chat in your phone's browser, which then works even in airplane mode.
+- **[Can my phone handle it?](kit/escolher.py)**: estimates, based on memory and free space, whether the model fits, and tells you which version to download and in which app.
+- **[Step-by-step instructions for your phone (in Portuguese)](kit/CELULAR.md)**: shows how to install it on iPhone and Android (the latter not yet confirmed) and how to prove the privacy in airplane mode.
+- **[AI on your computer](kit/pc/rodar.sh)**: sets up the AI engine, downloads the model, and opens a chat just for you. Tested on Linux.
+- **[Speed and refusal meter](kit/medir.py)**: asks your computer's AI questions, measures speed and time, and flags answers that look like refusals.
+
+**What's included**
+
+- **[Test questions](kit/provas/perguntas.json)**: includes 5 ordinary questions for the meter, on topics like health and history; you can swap in your own.
+- **[Model and app fact sheet](kit/modelos.json)**: lists the two versions of the model, their sizes, the apps, and a backup model with safety guardrails.
+- **[Responsible use rules (in Portuguese)](kit/USO-RESPONSAVEL.md)**: explains the precautions for using an uncensored AI: it makes mistakes, its answers need double-checking, and it's not for children.
+- **[Example with real measurements](exemplo)**: shows the full answers and the speeds we measured on a computer, using only the processor.
+- **[Kit tests](kit/testes/run.py)**: checks, without internet and without downloading the model, whether the computer kit's rules still work.
+
 ## In 1 minute
 
 ```bash

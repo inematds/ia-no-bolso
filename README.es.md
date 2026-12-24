@@ -33,6 +33,34 @@ La **IA en el bolsillo** es una IA que vive dentro de tu celular: funciona en mo
 
 El kit **no** incluye el archivo del modelo: se descarga directamente de Hugging Face. Lee la licencia de Liquid AI antes de usarlo.
 
+## Cuánto cuesta
+
+La guía, el kit y el archivo del modelo son gratis. La IA funciona en tu dispositivo: sin suscripción y sin cobro por pregunta. Necesitas un celular o una computadora que aguante e internet para descargar cerca de 1,1 GB. En las apps de celular, revisa el precio en la tienda oficial.
+
+- **🧠 IA:** No usa IA de suscripción. El modelo responde dentro de tu dispositivo y no gasta el límite de ningún plan. Gasta batería, memoria y tiempo.
+- **⚙️ Programa, sin IA:** Elegir el archivo, compilar el motor, abrir el chat y medir la velocidad. Todo se ejecuta en tu computadora, sin cobro por uso.
+- **🔌 Servicio externo:** Ninguna API de pago. Internet sirve para descargar el motor en GitHub y el modelo en Hugging Face, sin cuenta ni clave en el kit.
+
+## Qué incluye el kit
+
+Este kit te ayuda a usar una IA sin censura dentro de tu celular o computadora, sin enviar tus preguntas a la nube, y a medir la velocidad y las negativas en la computadora. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[IA que se abre en el navegador](celular/index.html)**: descarga 1,1 GB una vez y abre un chat en el navegador del celular, que después funciona incluso en modo avión.
+- **[¿Mi celular puede ejecutarlo?](kit/escolher.py)**: estima, según la memoria y el espacio libre, si el modelo cabe, e indica qué versión descargar y en qué aplicación.
+- **[Paso a paso en el celular (en portugués)](kit/CELULAR.md)**: muestra cómo instalarlo en iPhone y en Android (este aún no confirmado) y cómo comprobar la privacidad en modo avión.
+- **[IA en la computadora](kit/pc/rodar.sh)**: prepara el motor de la IA, descarga el modelo y abre un chat solo para ti. Probado en Linux.
+- **[Medidor de velocidad y negativas](kit/medir.py)**: le hace preguntas a la IA de tu computadora, mide la velocidad y el tiempo y señala las respuestas que parecen una negativa.
+
+**Lo que viene incluido**
+
+- **[Preguntas de prueba](kit/provas/perguntas.json)**: trae 5 preguntas normales para el medidor, con temas como salud e historia; puedes cambiarlas por las tuyas.
+- **[Ficha de los modelos y aplicaciones](kit/modelos.json)**: enumera las dos versiones del modelo, los tamaños, las aplicaciones y un modelo de respaldo con filtros de seguridad.
+- **[Reglas de uso responsable (en portugués)](kit/USO-RESPONSAVEL.md)**: explica los cuidados con una IA sin censura: se equivoca, hay que verificar lo que dice y no es para niños.
+- **[Ejemplo con mediciones reales](exemplo)**: muestra las respuestas completas y las velocidades que medimos en una computadora, solo con el procesador.
+- **[Pruebas del kit](kit/testes/run.py)**: verifica, sin internet y sin descargar el modelo, si las reglas del kit de computadora siguen funcionando.
+
 ## En 1 minuto
 
 ```bash

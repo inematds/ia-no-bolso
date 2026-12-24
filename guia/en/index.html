@@ -133,7 +133,7 @@
   .techhead h2{font-family:Sora;margin:.3em 0 0;font-size:clamp(1.5rem,3.4vw,2.1rem)}
   .techzone{background:var(--bg2)}
   .techzone .card{background:var(--card)}
-</style>
+/* lista do kit (D41) */.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -175,7 +175,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In short</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>When you use AI in a regular app, your question leaves your phone and goes to a company’s server. <strong>AI in your pocket</strong> works the other way around: it’s a small, open model (LFM3 1.7B, in an uncensored version) that you download once and run on your device, even in airplane mode. It’s for people who want privacy and don’t want to hear “I can’t answer that” in response to ordinary questions. This guide shows whether your phone can handle it, gives step-by-step instructions for iPhone and Android, and includes a free kit for running the same model on your computer.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="AI in your pocket — your AI on your phone: can my phone handle it, step-by-step iPhone guide, Android, proof in airplane mode, on your PC just for you, check anything serious" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -330,20 +330,53 @@
 </div></div>
 
 <div class="techzone">
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide, the kit, and the model file are free. The AI runs on your device: no subscription and no charge per question. You need a phone or computer that can handle it and internet to download about 1.1 GB. For the phone apps, check the price in the official store.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>It doesn't use subscription AI. The model answers inside your device and doesn't use up any plan limit. It uses battery, memory, and time.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>Choose the file, compile the engine, open the chat, and measure the speed. Everything runs on your computer, with no usage charges.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>No paid API. The internet is used to download the engine from GitHub and the model from Hugging Face, with no account or key needed in the kit.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Check whether your device can handle it and which file to download</td><td data-l="Who does it">⚙️ program on your computer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Test it in your phone's browser, without installing an app</td><td data-l="Who does it">🧠 AI on your device</td><td data-l="What it uses">free, downloads 1.1 GB once</td><td data-l="Where to change the model"><code>MODELOS</code></td></tr>
+<tr><td data-l="Step">Install the app on iPhone or Android and download the model</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">free model; check the app's price in the store</td><td data-l="Where to change the model">the model you download and choose in the app</td></tr>
+<tr><td data-l="Step">Set up your computer: compile the engine and download the model</td><td data-l="Who does it">⚙️ program on your computer</td><td data-l="What it uses">free, uses internet and disk space</td><td data-l="Where to change the model"><code>QUANT</code> changes the size; the model is fixed in the code, in <code>REPO</code></td></tr>
+<tr><td data-l="Step">Chat with the AI on your computer, even without internet</td><td data-l="Who does it">🧠 AI on your computer</td><td data-l="What it uses">nothing per question</td><td data-l="Where to change the model"><code>QUANT</code> changes the size; the model is fixed in the code, in <code>REPO</code></td></tr>
+<tr><td data-l="Step">Measure the speed and the refusals with 5 questions</td><td data-l="Who does it">🧠 AI on your computer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">uses the model already open at the <code>--url</code> address</td></tr>
+</table></div>
+<p class="cu-n">The repository doesn't list the price of the phone apps, and downloading over mobile data can use up your data allowance: use Wi-Fi if you can.</p>
+</div></section>
+
 <section id="kit"><div class="wrap">
-  <span class="chip">What’s in the kit</span>
-  <h2>What's in the kit, <span class="amb">without the model file</span></h2>
-  <p class="sub">The kit doesn’t include the model file: it downloads it directly from Hugging Face. Everything runs on Python 3 and bash.</p>
-  <div class="tbl"><table class="n">
-    <tr><th>File</th><th>Purpose</th></tr>
-    <tr><td><code>kit/escolher.py</code></td><td>Can my phone handle it? Recommends a file, app, and context based on memory and free space</td></tr>
-    <tr><td><code>kit/pc/rodar.sh</code></td><td>Compiles llama.cpp (CPU only), downloads the model while checking its size, starts it <strong>only on 127.0.0.1</strong></td></tr>
-    <tr><td><code>kit/medir.py</code></td><td>Measures tokens/s, time, and refusals; refuses to connect to any address that isn’t local</td></tr>
-    <tr><td><code>kit/provas/perguntas.json</code></td><td>5 ordinary questions (2 about “false refusals”): replace them with your own</td></tr>
-    <tr><td><code>kit/modelos.json</code></td><td>Files, sizes, apps, and fallback, checked on 13/11/2026</td></tr>
-    <tr><td><code>kit/CELULAR.md</code> · <code>kit/USO-RESPONSAVEL.md</code></td><td>Phone setup instructions and usage rules</td></tr>
-    <tr><td><code>exemplo/</code></td><td>Our measurements and raw answers</td></tr>
-  </table></div>
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you use an uncensored AI on your phone or computer, without sending your questions to the cloud, and measure speed and refusals on your computer. You get everything in the list below. It's free. The page opens in your phone's browser; the computer parts require Python, and running the AI on your computer also requires build tools.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main parts</h3>
+<ul class="lista sim">
+<li><div><strong>AI that opens in your browser</strong><span>downloads 1.1 GB once and opens a chat in your phone's browser, which then works even in airplane mode.</span></div></li>
+<li><div><strong>Can my phone handle it?</strong><span>estimates, based on memory and free space, whether the model fits, and tells you which version to download and in which app.</span></div></li>
+<li><div><strong>Step-by-step instructions for your phone (in Portuguese)</strong><span>shows how to install it on iPhone and Android (the latter not yet confirmed) and how to prove the privacy in airplane mode.</span></div></li>
+<li><div><strong>AI on your computer</strong><span>sets up the AI engine, downloads the model, and opens a chat just for you. Tested on Linux.</span></div></li>
+<li><div><strong>Speed and refusal meter</strong><span>asks your computer's AI questions, measures speed and time, and flags answers that look like refusals.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What's included</h3>
+<ul class="lista sim">
+<li><div><strong>Test questions</strong><span>includes 5 ordinary questions for the meter, on topics like health and history; you can swap in your own.</span></div></li>
+<li><div><strong>Model and app fact sheet</strong><span>lists the two versions of the model, their sizes, the apps, and a backup model with safety guardrails.</span></div></li>
+<li><div><strong>Responsible use rules (in Portuguese)</strong><span>explains the precautions for using an uncensored AI: it makes mistakes, its answers need double-checking, and it's not for children.</span></div></li>
+<li><div><strong>Example with real measurements</strong><span>shows the full answers and the speeds we measured on a computer, using only the processor.</span></div></li>
+<li><div><strong>Kit tests</strong><span>checks, without internet and without downloading the model, whether the computer kit's rules still work.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">

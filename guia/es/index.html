@@ -133,7 +133,7 @@
   .techhead h2{font-family:Sora;margin:.3em 0 0;font-size:clamp(1.5rem,3.4vw,2.1rem)}
   .techzone{background:var(--bg2)}
   .techzone .card{background:var(--card)}
-</style>
+/* lista do kit (D41) */.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -175,7 +175,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>Cuando usas la IA de una aplicación común, la pregunta sale del celular y llega al servidor de una empresa. <strong>IA en el bolsillo</strong> es lo contrario: un modelo pequeño y abierto (LFM3 1.7B, en una versión sin censura) que descargas una vez y funciona dentro del dispositivo, incluso en modo avión. Sirve para quienes quieren privacidad y no quieren escuchar «no puedo responder» ante una pregunta normal. Esta guía muestra si tu celular puede ejecutarlo, el paso a paso en iPhone y Android, y un kit gratis para correr el mismo modelo en la computadora.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="IA en el bolsillo — tu IA dentro del celular: ¿mi celular puede ejecutarla?, paso a paso en iPhone, Android, prueba del modo avión, solo para ti en la PC, verifica todo lo importante" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
@@ -330,20 +330,53 @@
 </div></div>
 
 <div class="techzone">
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía, el kit y el archivo del modelo son gratis. La IA funciona en tu dispositivo: sin suscripción y sin cobro por pregunta. Necesitas un celular o una computadora que aguante e internet para descargar cerca de 1,1 GB. En las apps de celular, revisa el precio en la tienda oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>No usa IA de suscripción. El modelo responde dentro de tu dispositivo y no gasta el límite de ningún plan. Gasta batería, memoria y tiempo.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>Elegir el archivo, compilar el motor, abrir el chat y medir la velocidad. Todo se ejecuta en tu computadora, sin cobro por uso.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>Ninguna API de pago. Internet sirve para descargar el motor en GitHub y el modelo en Hugging Face, sin cuenta ni clave en el kit.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Ver si el dispositivo aguanta y qué archivo descargar</td><td data-l="Quién lo hace">⚙️ programa en la computadora</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Probar en el navegador del celular, sin instalar una app</td><td data-l="Quién lo hace">🧠 IA en tu dispositivo</td><td data-l="Qué gasta">gratis, descarga 1,1 GB una vez</td><td data-l="Dónde se cambia el modelo"><code>MODELOS</code></td></tr>
+<tr><td data-l="Etapa">Instalar la app en iPhone o Android y descargar el modelo</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">modelo gratis; revisa el precio de la app en la tienda</td><td data-l="Dónde se cambia el modelo">el modelo que descargas y eliges en la app</td></tr>
+<tr><td data-l="Etapa">Preparar la computadora: compilar el motor y descargar el modelo</td><td data-l="Quién lo hace">⚙️ programa en la computadora</td><td data-l="Qué gasta">gratis, usa internet y espacio en disco</td><td data-l="Dónde se cambia el modelo"><code>QUANT</code> cambia el tamaño; el modelo está fijo en el código, en <code>REPO</code></td></tr>
+<tr><td data-l="Etapa">Conversar con la IA en la computadora, incluso sin internet</td><td data-l="Quién lo hace">🧠 IA en tu computadora</td><td data-l="Qué gasta">nada por pregunta</td><td data-l="Dónde se cambia el modelo"><code>QUANT</code> cambia el tamaño; el modelo está fijo en el código, en <code>REPO</code></td></tr>
+<tr><td data-l="Etapa">Medir la velocidad y los rechazos con 5 preguntas</td><td data-l="Quién lo hace">🧠 IA en tu computadora</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">usa el modelo ya abierto en la dirección de <code>--url</code></td></tr>
+</table></div>
+<p class="cu-n">El repositorio no informa el precio de las apps de celular, y descargar con datos móviles puede consumir tu plan de datos: mejor usa Wi-Fi.</p>
+</div></section>
+
 <section id="kit"><div class="wrap">
-  <span class="chip">Qué incluye el kit</span>
-  <h2>Qué trae el kit, <span class="amb">sin el archivo del modelo</span></h2>
-  <p class="sub">El kit no incluye el archivo del modelo: se descarga directamente desde Hugging Face. Todo funciona con Python 3 y bash.</p>
-  <div class="tbl"><table class="n">
-    <tr><th>Archivo</th><th>Para qué sirve</th></tr>
-    <tr><td><code>kit/escolher.py</code></td><td>¿Mi celular puede ejecutarla? Indica el archivo, la aplicación y el contexto según la memoria y el espacio libre</td></tr>
-    <tr><td><code>kit/pc/rodar.sh</code></td><td>Compila llama.cpp (solo CPU), descarga el modelo y verifica su tamaño; lo inicia <strong>solo en 127.0.0.1</strong></td></tr>
-    <tr><td><code>kit/medir.py</code></td><td>Mide tokens/s, tiempo y rechazos; se niega a comunicarse con direcciones que no sean locales</td></tr>
-    <tr><td><code>kit/provas/perguntas.json</code></td><td>5 preguntas normales (2 de «rechazo falso»): cámbialas por las tuyas</td></tr>
-    <tr><td><code>kit/modelos.json</code></td><td>Archivos, tamaños, aplicaciones y alternativa, verificados el 13/11/2026</td></tr>
-    <tr><td><code>kit/CELULAR.md</code> · <code>kit/USO-RESPONSAVEL.md</code></td><td>Instrucciones paso a paso para el celular y reglas de uso</td></tr>
-    <tr><td><code>exemplo/</code></td><td>Nuestras mediciones y respuestas sin procesar</td></tr>
-  </table></div>
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a usar una IA sin censura dentro de tu celular o computadora, sin enviar tus preguntas a la nube, y a medir la velocidad y las negativas en la computadora. Para eso, recibes todo lo que está en la lista de abajo. Es gratis. La página se abre en el navegador del celular; las piezas de computadora requieren Python, y poner en marcha la IA en ella también requiere programas de compilación.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>IA que se abre en el navegador</strong><span>descarga 1,1 GB una vez y abre un chat en el navegador del celular, que después funciona incluso en modo avión.</span></div></li>
+<li><div><strong>¿Mi celular puede ejecutarlo?</strong><span>estima, según la memoria y el espacio libre, si el modelo cabe, e indica qué versión descargar y en qué aplicación.</span></div></li>
+<li><div><strong>Paso a paso en el celular (en portugués)</strong><span>muestra cómo instalarlo en iPhone y en Android (este aún no confirmado) y cómo comprobar la privacidad en modo avión.</span></div></li>
+<li><div><strong>IA en la computadora</strong><span>prepara el motor de la IA, descarga el modelo y abre un chat solo para ti. Probado en Linux.</span></div></li>
+<li><div><strong>Medidor de velocidad y negativas</strong><span>le hace preguntas a la IA de tu computadora, mide la velocidad y el tiempo y señala las respuestas que parecen una negativa.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Preguntas de prueba</strong><span>trae 5 preguntas normales para el medidor, con temas como salud e historia; puedes cambiarlas por las tuyas.</span></div></li>
+<li><div><strong>Ficha de los modelos y aplicaciones</strong><span>enumera las dos versiones del modelo, los tamaños, las aplicaciones y un modelo de respaldo con filtros de seguridad.</span></div></li>
+<li><div><strong>Reglas de uso responsable (en portugués)</strong><span>explica los cuidados con una IA sin censura: se equivoca, hay que verificar lo que dice y no es para niños.</span></div></li>
+<li><div><strong>Ejemplo con mediciones reales</strong><span>muestra las respuestas completas y las velocidades que medimos en una computadora, solo con el procesador.</span></div></li>
+<li><div><strong>Pruebas del kit</strong><span>verifica, sin internet y sin descargar el modelo, si las reglas del kit de computadora siguen funcionando.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="pre"><div class="wrap">
